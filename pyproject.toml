@@ -1,0 +1,19 @@
+[build-system]
+requires = ["setuptools>=65"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "srt-check"
+version = "0.1.0"
+description = "Offline SubRip subtitle timing and structure checks"
+readme = "README.md"
+requires-python = ">=3.11"
+license = {text = "MIT"}
+authors = [{name = "Soumil Makhija"}]
+dependencies = []
+
+[project.scripts]
+srt-check = "srt_check.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
